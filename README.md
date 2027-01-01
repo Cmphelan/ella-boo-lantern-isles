@@ -4,7 +4,11 @@ An original 3D dragon adventure for the browser. Ella Boo, a small coral dragon 
 
 There are three open islands, two timed flying stages and a boss fight. All characters, levels, art and music are original and generated in code, so there are no image or sound files.
 
-## Play locally
+## Play
+
+**[Play it in your browser](https://cmphelan.github.io/ella-boo-lantern-isles/)**, on a phone, tablet or computer. On a phone, turn it sideways for the best view.
+
+## Run it locally
 
 Open `index.html` in a browser, or serve the folder:
 
